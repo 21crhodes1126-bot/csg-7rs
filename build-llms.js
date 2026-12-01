@@ -135,7 +135,7 @@ c.TOPICS.forEach(([id, name]) => {
   const ids = Object.keys(c.RESOURCES).filter((k) => c.RESOURCES[k].topic === id);
   if (!ids.length) return;
   p(`### ${name}`);
-  ids.forEach((k) => { const r = c.RESOURCES[k]; p(`- [${r.title}](${r.url}): ${r.type}, ${r.source}, ${r.author}. ${r.why}`); });
+  ids.forEach((k) => { const r = c.RESOURCES[k]; p(`- [${r.title}](${r.url}): ${r.type}, ${r.source}, ${r.author}. ${r.why}${r.byu ? ` Free for BYU students through the library: ${r.byu}` : ""}`); });
   p();
 });
 

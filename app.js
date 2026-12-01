@@ -25,11 +25,12 @@
   /* ---------- Shared bits ---------- */
   function libRow(id) {
     const r = RESOURCES[id]; if (!r) return "";
-    return `<a href="${esc(r.url)}" target="_blank" rel="noopener">
+    /* The title link stretches over the whole row; the BYU link sits above it. */
+    return `<div class="lib-row">
       <div class="ty">${esc(r.type)}<small>${esc(r.source)}</small></div>
-      <div><h3>${esc(r.title)}</h3><div class="au">${esc(r.author)}</div><div class="url">${esc(r.url)}</div></div>
-      <p class="why">${esc(r.why)}</p>
-      <span class="arr" aria-hidden="true">↗</span></a>`;
+      <div><h3><a class="lib-main" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></h3><div class="au">${esc(r.author)}</div><div class="url">${esc(r.url)}</div></div>
+      <div class="side"><p class="why">${esc(r.why)}</p>${r.byu ? `<a class="byu" href="${esc(r.byu)}" target="_blank" rel="noopener" title="Sign in with your BYU NetID to read the full text.">Free through BYU Library ↗</a>` : ""}</div>
+      <span class="arr" aria-hidden="true">↗</span></div>`;
   }
   const resChip = (id) => { const r = RESOURCES[id]; return r ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.type)} · ${esc(r.title)}</a>` : ""; };
   const learnChips = (ids) => ids && ids.length ? `<div class="learn-chips">${ids.map((id) => { const r = RESOURCES[id]; return r ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)} ↗</a>` : ""; }).join("")}</div>` : "";
@@ -353,7 +354,7 @@
     app.innerHTML = `<div class="guide">
       <span class="label rise"><b>Library</b> &nbsp;·&nbsp; ${Object.keys(RESOURCES).length} vetted sources</span>
       <h1 class="rise d1">Where to learn the tools</h1>
-      <p class="lede rise d2">Sources are grouped by task, since the same one often helps at three gates. Each opens in a new tab.</p>
+      <p class="lede rise d2">Sources are grouped by task, since the same one often helps at three gates. Each opens in a new tab. Harvard Business Review articles are paywalled, so BYU students can use the library link under each one to read them free.</p>
       ${TOPICS.map(([id, name], i) => { const ids = Object.keys(RESOURCES).filter((k) => RESOURCES[k].topic === id); return ids.length ? `<section><div class="sec-head"><i>${i + 1}</i><h2>${esc(name)}</h2></div><div class="lib">${ids.map(libRow).join("")}</div></section>` : ""; }).join("")}
       <section class="ai"><div class="sec-head"><i>${TOPICS.length + 1}</i><h2>${esc(AI_INTRO.title)}</h2><p>${esc(AI_INTRO.lead)} To give an AI tool the whole model at once, share the <a href="llms.txt">plain-text version</a> of this site.</p></div>
         <p class="warn"><b>One hard rule.</b> ${esc(AI_INTRO.rule)}</p>
