@@ -6,26 +6,26 @@ const RESOURCES = {
   hbrRightProblem: { type: "Article", source: "Harvard Business Review", title: "Are You Solving the Right Problems?", author: "Thomas Wedell-Wedellsborg", url: "https://hbr.org/2017/01/are-you-solving-the-right-problems", why: "Seven ways to reframe a problem before you commit to solving it. Read it in week one.", topic: "define" },
   strategyuTree: { type: "Article", source: "StrategyU", title: "Issue Trees: What Are They and How Do You Use Them?", author: "Paul Millerd", url: "https://strategyu.co/issue-tree", why: "How to break a question into branches, with worked examples. The clearest short guide we found.", topic: "define" },
   fiveWhys: { type: "Article", source: "MindTools", title: "5 Whys", author: "MindTools", url: "https://www.mindtools.com/a3mi00v/5-whys", why: "Ten minutes. Turns a symptom into something the client could actually change.", topic: "define" },
-  porter: { type: "Article", source: "Harvard Business Review", title: "The Five Competitive Forces That Shape Strategy", author: "Michael E. Porter", url: "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy", why: "Porter's own update, not a summary of it. Use it when industry structure is part of the problem.", topic: "define" },
+  porter: { type: "Article", source: "Harvard Business Review", title: "The Five Competitive Forces That Shape Strategy", author: "Michael E. Porter", url: "https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy", why: "Porter's own updated version of the Five Forces. Use it when industry structure is part of the problem.", topic: "define" },
   chevallier: { type: "Site", source: "Powerful Problem Solving", title: "Powerful Problem Solving", author: "Arnaud Chevallier, IMD", url: "https://www.powerful-problem-solving.com/", why: "Short pieces on framing problems and building diagnostic trees. A second voice on the same tools.", topic: "define" },
 
   thinkMece: { type: "Article", source: "Think Insights", title: "Problem Structuring and Hypothesis-Driven Consulting", author: "Think Insights", url: "https://thinkinsights.net/playbooks/problem-structuring-hypothesis-driven-consulting-playbook-issue-trees-mece", why: "Issue tree versus hypothesis tree, and how to know when a branch is deep enough to stop.", topic: "plan" },
   mck7: { type: "Article", source: "McKinsey Quarterly", title: "How to master the seven-step problem-solving process", author: "McKinsey, 2019", url: "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process", why: "The full arc from defining a problem to communicating the answer. Useful context for the whole model.", topic: "plan" },
   bulletproof: { type: "Book", source: "Conn and McLean", title: "Bulletproof Problem Solving", author: "Charles Conn and Robert McLean", url: "https://bulletproofproblemsolving.com/", why: "Thirty worked examples of logic trees. Chapter 6 is a practical guide to picking an analysis.", topic: "plan" },
 
-  nngInterviews: { type: "Article", source: "Nielsen Norman Group", title: "User Interviews 101", author: "Maria Rosala and Kara Pernice", url: "https://www.nngroup.com/articles/user-interviews/", why: "How to plan, run and write up an interview so it produces evidence instead of opinions.", topic: "research" },
+  nngInterviews: { type: "Article", source: "Nielsen Norman Group", title: "User Interviews 101", author: "Maria Rosala and Kara Pernice", url: "https://www.nngroup.com/articles/user-interviews/", why: "How to plan, run and write up an interview so it produces evidence you can use.", topic: "research" },
   questions: { type: "Article", source: "Harvard Business Review", title: "The Surprising Power of Questions", author: "Alison Wood Brooks and Leslie K. John", url: "https://hbr.org/2018/05/the-surprising-power-of-questions", why: "Which questions get people to tell you what is really going on, and what order to ask them in.", topic: "research" },
-  momTest: { type: "Book", source: "Rob Fitzpatrick", title: "The Mom Test", author: "Rob Fitzpatrick", url: "https://www.momtestbook.com/", why: "How to ask about past behavior rather than future promises. Essential if your client is a startup.", topic: "research" },
+  momTest: { type: "Book", source: "Rob Fitzpatrick", title: "The Mom Test", author: "Rob Fitzpatrick", url: "https://www.momtestbook.com/", why: "How to ask about what people have already done, which tells you more than what they promise. Essential if your client is a startup.", topic: "research" },
   pew: { type: "Guide", source: "Pew Research Center", title: "Writing Survey Questions", author: "Pew Research Center", url: "https://www.pewresearch.org/our-methods/u-s-surveys/writing-survey-questions/", why: "Read this before a survey goes out. It will catch the leading and double-barreled questions.", topic: "research" },
   hbsFinancials: { type: "Article", source: "HBS Online", title: "Reading and Understanding Financial Statements", author: "Harvard Business School Online", url: "https://online.hbs.edu/blog/post/how-to-read-financial-statements", why: "Enough to size a problem in dollars and judge whether the client can afford your recommendation.", topic: "research" },
 
   minto: { type: "Site", source: "Barbara Minto", title: "The Minto Pyramid Principle", author: "Barbara Minto", url: "https://www.barbaraminto.com/", why: "Where SCQA comes from. State the answer, then group the support beneath it.", topic: "story" },
   pyramidVideo: { type: "Video", source: "Analyst Academy", title: "Consultant Explains the Pyramid Principle", author: "Analyst Academy", url: "https://www.youtube.com/watch?v=elMPIxLYtoc", why: "Ten minutes, with slides on screen. The fastest way to see answer-first structure in action.", topic: "story" },
-  actionTitles: { type: "Article", source: "Slideworks", title: "How to Write Slide Action Titles", author: "Slideworks", url: "https://slideworks.io/resources/how-to-write-action-titles-like-mckinsey", why: "The single habit that most improves a deck. Every title states the takeaway, not the topic.", topic: "story" },
+  actionTitles: { type: "Article", source: "Slideworks", title: "How to Write Slide Action Titles", author: "Slideworks", url: "https://slideworks.io/resources/how-to-write-action-titles-like-mckinsey", why: "The single habit that most improves a deck. Every title states the takeaway.", topic: "story" },
   swd: { type: "Site", source: "Storytelling with Data", title: "Storytelling with Data", author: "Cole Nussbaumer Knaflic", url: "https://www.storytellingwithdata.com/", why: "Before and after examples of real charts. Use it when a slide has data but no message.", topic: "story" },
   duarteStory: { type: "Article", source: "Harvard Business Review", title: "Structure Your Presentation Like a Story", author: "Nancy Duarte", url: "https://hbr.org/2012/10/structure-your-presentation-li", why: "What is, what could be, and the gap between. Useful when the deck is accurate but flat.", topic: "story" },
 
-  ideo: { type: "Article", source: "IDEO U", title: "7 Brainstorming Rules", author: "IDEO U", url: "https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming", why: "Rules that keep a team generating options instead of arguing about the first one.", topic: "recommend" },
+  ideo: { type: "Article", source: "IDEO U", title: "7 Brainstorming Rules", author: "IDEO U", url: "https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming", why: "Rules that keep a team generating options before anyone argues about the first one.", topic: "recommend" },
   decisionMatrix: { type: "Article", source: "ASQ", title: "What Is a Decision Matrix?", author: "American Society for Quality", url: "https://asq.org/quality-resources/decision-matrix", why: "How to score options against weighted criteria without inventing precision you do not have.", topic: "recommend" },
   premortem: { type: "Article", source: "Harvard Business Review", title: "Performing a Project Premortem", author: "Gary Klein", url: "https://hbr.org/2007/09/performing-a-project-premortem", why: "A twenty-minute exercise that surfaces the risks nobody wants to raise in a normal meeting.", topic: "recommend" },
   kotter: { type: "Article", source: "Harvard Business Review", title: "Leading Change: Why Transformation Efforts Fail", author: "John P. Kotter", url: "https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail", why: "Eight reasons good recommendations die after the consultants leave. A checklist for your sequencing.", topic: "recommend" },
@@ -33,7 +33,7 @@ const RESOURCES = {
 
   killerPresentation: { type: "Article", source: "Harvard Business Review", title: "How to Give a Killer Presentation", author: "Chris Anderson, TED", url: "https://hbr.org/2013/06/how-to-give-a-killer-presentation", why: "Framing, delivery and rehearsal, from the person who coaches TED speakers.", topic: "deliver" },
   advice: { type: "Article", source: "Harvard Business Review", title: "The Art of Giving and Receiving Advice", author: "David Garvin and Joshua Margolis", url: "https://hbr.org/2015/01/the-art-of-giving-and-receiving-advice", why: "Why good advice gets rejected. Read it as the client's side of the table.", topic: "deliver" },
-  listeners: { type: "Article", source: "Harvard Business Review", title: "What Great Listeners Actually Do", author: "Jack Zenger and Joseph Folkman", url: "https://hbr.org/2016/07/what-great-listeners-actually-do", why: "Listening to understand rather than to reply, described as behaviors you can copy.", topic: "deliver" },
+  listeners: { type: "Article", source: "Harvard Business Review", title: "What Great Listeners Actually Do", author: "Jack Zenger and Joseph Folkman", url: "https://hbr.org/2016/07/what-great-listeners-actually-do", why: "How to listen so you understand the other person, described as behaviors you can copy.", topic: "deliver" },
 
   teams: { type: "Article", source: "Harvard Business Review", title: "The Discipline of Teams", author: "Jon Katzenbach and Douglas Smith", url: "https://hbr.org/1993/03/the-discipline-of-teams-2", why: "What separates a team from a group of people assigned to the same project.", topic: "teams" },
   edmondson: { type: "Video", source: "TEDxHGSE", title: "Building a Psychologically Safe Workplace", author: "Amy Edmondson, Harvard Business School", url: "https://www.youtube.com/watch?v=LhoLuui9gX8", why: "Eleven minutes on why teams that admit mistakes early outperform teams that do not.", topic: "teams" },
@@ -50,7 +50,7 @@ const TOPICS = [
 ];
 
 const STAGES = [
-  { id: "recognize", num: 1, name: "Recognize", tagline: "Define the real problem", gates: [1], weeks: "3–4 weeks" },
+  { id: "recognize", num: 1, name: "Recognize", tagline: "Define the real problem", gates: [1], weeks: "3 to 4 weeks" },
   { id: "research", num: 2, name: "Research", tagline: "Plan, then prove", gates: [2, 3], weeks: "5 weeks" },
   { id: "recommend", num: 3, name: "Recommend", tagline: "Build the path forward", gates: [4], weeks: "2 weeks" },
   { id: "retain", num: 4, name: "Retain", tagline: "Deliver and stay", gates: [5], weeks: "2 weeks" },
@@ -77,7 +77,7 @@ const GATES = [
     title: "Define the problem",
     objective: "Leave with a problem the client agrees with, a first answer, and a map of what to prove.",
     duration: { mba: "3 weeks", emba: "4 weeks" },
-    lead: "Clients hire us with a symptom in hand. Sales are flat, turnover is up, a competitor keeps winning deals. Gate 1 is where you turn that into a problem worth solving. Everything downstream inherits what you decide here, so a week spent sharpening the question saves a month of research nobody can use.",
+    lead: "Clients hire us with a symptom in hand. Sales are flat, turnover is up, a competitor keeps winning deals. At Gate 1 you turn that into a problem worth solving. Everything downstream inherits what you decide here, so a week spent sharpening the question saves a month of research nobody can use.",
     settles: [
       "What the real problem is, in words the client agrees with",
       "What it is costing them, in dollars, hours or customers",
@@ -85,7 +85,7 @@ const GATES = [
       "A first answer you expect to be wrong",
     ],
     deliverables: [
-      { name: "Problem statement", form: "One page", what: "The question in one sentence. What it is costing the client, what is in and out of scope, the constraints you have to respect, and who makes the decision.", good: ["Someone outside the team could read it and say what \"solved\" means.", "The client has read it and agreed, or you have noted what they changed.", "It names a cause or a decision, not a symptom."] },
+      { name: "Problem statement", form: "One page", what: "The question in one sentence. What it is costing the client, what is in and out of scope, the constraints you have to respect, and who makes the decision.", good: ["Someone outside the team could read it and say what \"solved\" means.", "The client has read it and agreed, or you have noted what they changed.", "It names the cause or the decision behind the symptom."] },
       { name: "SCQA with a day-one answer", form: "One slide", what: "Situation, Complication, Question, Answer. The Question matches your problem statement word for word, and the Answer is your best guess today.", good: ["It fits on one slide in the CSG template.", "The Answer is a real claim that could turn out to be wrong.", "You can say what evidence would change it."] },
       { name: "Issue tree with hypotheses", form: "One page, three levels or more", what: "The question broken into branches that do not overlap and together cover it, ending in things a person could go and test.", good: ["Each end branch is a question one person could answer.", "Branches do not overlap and nothing obvious is missing.", "The branches you plan to test first are marked."] },
     ],
@@ -95,14 +95,14 @@ const GATES = [
       "What would convince you your day-one answer is wrong?",
     ],
     exercises: [
-      { h: "Interview the sponsor and two people who live with the problem", fit: "Every project", p: "Ask for the story, not the diagnosis. Map who owns the problem, who feels it, and who decides.", res: ["nngInterviews", "questions"] },
+      { h: "Interview the sponsor and two people who live with the problem", fit: "Every project", p: "Ask them to tell you what happened, and save their diagnosis for later. Map who owns the problem, who feels it, and who decides.", res: ["nngInterviews", "questions"] },
       { h: "Run 5 Whys on the headline symptom", fit: "Every project", p: "Start with the client's own words. Stop where the answer becomes something they could actually change.", res: ["fiveWhys"] },
       { h: "Write three competing problem statements, keep one", fit: "Every project", p: "A cost problem, a growth problem, a capability problem. Two sentences on why the other two lose.", res: ["hbrRightProblem"] },
       { h: "Size the problem", fit: "Every project", p: "Dollars, hours or customers per year. Order of magnitude is fine. Show your assumptions.", res: ["hbsFinancials"] },
       { h: "List the assumptions", fit: "Every project", p: "Two lists. What the client assumes about the problem, and what would have to be true for this to be the problem at all." },
       { h: "Build a one-page company snapshot", fit: "Established companies", p: "History, what they sell and to whom, recent moves, financial health, who runs the relevant unit.", res: ["hbsFinancials"] },
       { h: "Scan the industry", fit: "Analytical and market projects", p: "Five Forces, a PEST pass, the closest competitors. Keep only what changes how you see the problem.", res: ["porter"] },
-      { h: "Talk to customers", fit: "Startups and open-ended projects", p: "Five to eight short conversations about what people did, not what they say they would do.", res: ["momTest"] },
+      { h: "Talk to customers", fit: "Startups and open-ended projects", p: "Five to eight short conversations about what people did in the past.", res: ["momTest"] },
       { h: "Walk the process", fit: "Operations and service projects", p: "A site visit, or half a day beside the people doing the work. Problems look different on the floor." },
       { h: "Draft the final slide headline today", fit: "Every project", p: "It will be wrong. Writing it anyway shows you what you would need to know to make it right.", res: ["minto"] },
     ],
@@ -113,7 +113,7 @@ const GATES = [
     title: "Plan the work",
     objective: "Decide what you will prove, what would disprove it, who owns each test, and what the deck will say.",
     duration: { mba: "2 weeks", emba: "2 weeks" },
-    lead: "Research without a plan produces a pile of facts and a scramble at the end to make them mean something. Gate 2 is where you decide what you are trying to prove and how you would know if you were wrong, before anyone collects anything. Teams that plan well finish the research stage early.",
+    lead: "Research without a plan produces a pile of facts and a scramble at the end to make them mean something. At Gate 2 you decide what you are trying to prove and how you would know if you were wrong, before anyone collects anything. Teams that plan well finish the research stage early.",
     settles: [
       "Which hypotheses are worth testing, and which branches you dropped",
       "What evidence would prove or kill each one",
@@ -122,7 +122,7 @@ const GATES = [
     ],
     deliverables: [
       { name: "Hypothesis and test plan", form: "One page or a table", what: "For every hypothesis you kept: the data you need, the test you will run, what result supports it, what result kills it, who owns it, and the date.", good: ["Every hypothesis has a written condition that would refute it.", "There are no more tests than the team can run in the time.", "Requests for client data have already gone out."] },
-      { name: "Ghost deck", form: "10–15 slides, titles and sketches", what: "The final presentation drafted now, as slide titles in order with hand-sketched charts. This is the deck the client sees at every check-in from here on.", good: ["Reading only the titles tells the whole argument.", "Every slide traces back to a hypothesis or to the SCQA.", "The client has seen it and you recorded their reaction."] },
+      { name: "Ghost deck", form: "10 to 15 slides, titles and sketches", what: "The final presentation drafted now, as slide titles in order with hand-sketched charts. This is the deck the client sees at every check-in from here on.", good: ["Reading only the titles tells the whole argument.", "Every slide traces back to a hypothesis or to the SCQA.", "The client has seen it and you recorded their reaction."] },
       { name: "Workplan", form: "One page", what: "The timeline to Gate 3, who owns which workstream, the client meeting cadence, and how the team will work.", good: ["Every team member owns at least one hypothesis.", "The findings preview with the client is booked.", "Today's Answer is updated and dated."] },
     ],
     review: [
@@ -132,7 +132,7 @@ const GATES = [
     ],
     exercises: [
       { h: "Prune the issue tree to what moves the answer", fit: "Every project", p: "Rank the end branches by how much they would change the recommendation and how hard they are to test. Keep a handful.", res: ["thinkMece"] },
-      { h: "Write the refutation for every hypothesis", fit: "Every project", p: "If you cannot name data that would make you drop it, you have a belief rather than a hypothesis." },
+      { h: "Write the refutation for every hypothesis", fit: "Every project", p: "If you cannot name data that would make you drop it, it's a belief. A hypothesis can be proven wrong." },
       { h: "Match the method to the question", fit: "Every project", p: "Interviews answer why and how. Surveys answer how many. Financials and operating data answer how much. Pick the cheapest method that can settle the question.", res: ["mck7"] },
       { h: "Sketch every exhibit with made-up numbers", fit: "Every project", p: "Label the axes. If you cannot draw the chart, you do not yet know what data you need.", res: ["swd", "actionTitles"] },
       { h: "Inventory the data", fit: "Every project", p: "What the client already has, what is public, what you have to create. Request the first group this week." },
@@ -149,7 +149,7 @@ const GATES = [
     title: "Find the answer",
     objective: "Run the tests, decide which hypotheses survive, and say what it all means in one page.",
     duration: { mba: "3 weeks", emba: "3 weeks" },
-    lead: "This is the longest stretch of real work in the engagement, and the easiest place to lose the thread. Teams collect more than they can use and grow attached to one striking chart. Gate 3 brings it back to a single question: what do you know now that you did not know three weeks ago?",
+    lead: "This is the longest stretch of real work in the engagement, and the easiest place to lose the thread. Teams collect more than they can use and grow attached to one striking chart. Gate 3 brings it back to a single question. What do you know now that you did not know three weeks ago?",
     settles: [
       "Which hypotheses survived the evidence, and which did not",
       "What the surviving findings add up to",
@@ -182,7 +182,7 @@ const GATES = [
     title: "Build the recommendation",
     objective: "Turn findings into real options, choose with the client, and make the chosen path runnable.",
     duration: { mba: "2 weeks", emba: "2 weeks" },
-    lead: "A finding is not a recommendation. The client does not need to hear that onboarding takes forty days. They need to know what to do about it, in what order, and what it will take. Gate 4 turns evidence into a decision they can make and a plan they can start on Monday.",
+    lead: "A finding tells the client what is true. A recommendation tells them what to do. If onboarding takes forty days, the client needs to know what to do about it, in what order, and what it will take. Gate 4 turns evidence into a decision they can make and a plan they can start on Monday.",
     settles: [
       "The options worth considering, and why the others were dropped",
       "Which one the client chose, and on what evidence",
@@ -190,9 +190,9 @@ const GATES = [
       "What could go wrong, and whether this survives six months",
     ],
     deliverables: [
-      { name: "Options matrix", form: "One slide plus backup", what: "Four to six genuinely different options placed on impact against the client's capacity to do them, with the evidence behind each placement.", good: ["Options differ in kind, not by degree.", "Each placement cites a finding from Gate 3.", "The two or three you took to the client are marked, with their choice."] },
+      { name: "Options matrix", form: "One slide plus backup", what: "Four to six genuinely different options placed on impact against the client's capacity to do them, with the evidence behind each placement.", good: ["Each option takes a different approach. Two sizes of the same idea count as one option.", "Each placement cites a finding from Gate 3.", "The two or three you took to the client are marked, with their choice."] },
       { name: "Final deck", form: "Client-ready", what: "An answer-first summary, the recommendations with sequence, resources and risks, and an appendix that lets the client read the work without you in the room.", good: ["Problem to proof to prescription reads straight through without narration.", "Each recommendation says what to do, who does it, and by when.", "Another CSG team has reviewed it and you acted on the feedback."] },
-      { name: "Implementation and risk plan", form: "Two or three slides", what: "The first ninety days, who champions it, budget and headcount, two or three measures, the main risks, and whether each recommendation survives after you leave.", good: ["A named client role owns each recommendation.", "The measures are few, specific and already trackable.", "Anything unlikely to last six months is flagged, not hidden."] },
+      { name: "Implementation and risk plan", form: "Two or three slides", what: "The first ninety days, who champions it, budget and headcount, two or three measures, the main risks, and whether each recommendation survives after you leave.", good: ["A named client role owns each recommendation.", "The measures are few, specific and already trackable.", "Anything unlikely to last six months is flagged openly."] },
     ],
     review: [
       "Pick a recommendation. Which finding does it rest on?",
@@ -217,7 +217,7 @@ const GATES = [
     title: "Deliver and stay",
     objective: "Present so the client acts, leave them equipped to continue, and open the door to the next engagement.",
     duration: { mba: "2 weeks", emba: "2 weeks" },
-    lead: "Three months of work ride on one hour in a room. Gate 5 is where the client decides whether to act, so the job here is to be useful. That means a presentation the room can follow, a document that stands up without you, and a clear handoff of who does what next. It is also where the next engagement starts.",
+    lead: "Three months of work ride on one hour in a room. At Gate 5 the client decides whether to act, so your job here is to be useful. That means a presentation the room can follow, a document that stands up without you, and a clear handoff of who does what next. The next engagement starts here too.",
     settles: [
       "That the decision-makers heard the recommendation and understood it",
       "What the client does in the first ninety days, and who owns it",
@@ -262,7 +262,7 @@ const HABITS = [
       "Roles assigned, a standing meeting set, one team activity done, a short charter on how you will work.",
       "Everyone owns at least one hypothesis and can say how it feeds the answer.",
       "Work delivered on time, a second reader on every conclusion, and a challenge session held.",
-      "Each person can point to their contribution. Dissent is recorded rather than suppressed. Disagreeing and committing is a skill.",
+      "Each person can point to their contribution. Dissent is written down and kept. Disagreeing and committing is a skill.",
       "Peer evaluations, reflections and the retrospective are done.",
     ],
     learn: ["teams", "edmondson"],
@@ -273,7 +273,7 @@ const HABITS = [
     habits: [
       "Open every meeting with Today's Answer, then status, then what you need from them.",
       "Put a source on every slide. The client will check.",
-      "Listen to understand rather than to reply. Ask one more question than feels natural.",
+      "Listen to understand the other person before you plan your reply. Ask one more question than feels natural.",
       "Know the client as a person: their background, what else is on their plate.",
       "Say early that this could be the first of several engagements.",
     ],
@@ -288,12 +288,12 @@ const HABITS = [
   },
   {
     key: "story", name: "Refine", full: "Refine the story and deliverable",
-    lead: "The deck is not something you make at the end. It is the running record of the team's thinking, started in week one as a ghost deck and sharpened at every gate. If the story cannot be told from the slide titles alone, it is not finished.",
+    lead: "The deck is the running record of the team's thinking. You start it in week one as a ghost deck and sharpen it at every gate. If the story cannot be told from the slide titles alone, it is not finished.",
     habits: [
       "Every title is a sentence with a point. \"Overview\" is not a title.",
       "One idea per slide, one exhibit that proves it, a source line underneath.",
       "Lead with the answer. The room can always ask for the backup.",
-      "Use the CSG template from the first draft, not the last.",
+      "Use the CSG template from the first draft onward.",
       "Read the titles aloud in order before every client meeting.",
     ],
     byGate: [
@@ -309,7 +309,7 @@ const HABITS = [
 
 const PROCESS = {
   title: "How it works",
-  lead: "Every CSG engagement runs the same arc. Four stages of work, with a gate between each one. A gate is a checkpoint rather than an exam. You show your faculty advisor what the team has worked out, talk it through for twenty to thirty minutes, and together decide whether the next stage can safely start.",
+  lead: "Every CSG engagement runs the same arc. There are four stages of work, with a gate between each one. A gate is a working checkpoint. You show your faculty advisor what the team has worked out, talk it through for twenty to thirty minutes, and together decide whether the next stage can safely start.",
 
   whatIsGate: [
     "Gates sit where weak work would cost the most to carry forward. There's one after the problem is defined, after the plan, after the analysis, after the recommendation and after delivery.",
@@ -340,11 +340,11 @@ const PROCESS = {
     ["Prune before you plan", "A team of five can test six to eight hypotheses well in three weeks. Pick those and park the rest."],
     ["Keep the hypothesis in front of you", "Start every working session by saying which hypothesis it serves. If the work serves none, stop."],
     ["Let the findings change the story", "When the evidence contradicts the ghost deck, the deck is what changes."],
-    ["Show the client early and often", "Anything they see for the first time at the final presentation is a failure of the process, not of the work."],
+    ["Show the client early and often", "Anything they see for the first time at the final presentation is a failure of the process."],
   ],
 
   values: {
-    lead: "CSG has four values, each expressed through two behaviors. They are not decoration on this process. They are how the work gets judged, in your reviews and by the client.",
+    lead: "CSG has four values, each expressed through two behaviors. Your reviews and the client both judge the work against them.",
     rows: [
       ["Christ-Centered", "Be teachable · Have integrity", "Ask for help early. Never present a number you have not checked yourself."],
       ["Accountable", "Take ownership · Be transparent", "Every workstream has a name on it, and the client hears bad news from you first."],
@@ -355,7 +355,7 @@ const PROCESS = {
 
   faq: [
     ["Who reviews the gates?", "Whichever faculty advisor is assigned to your engagement, Paul or Troy. They are also the first call when the team is stuck between gates."],
-    ["What if a suggested form does not fit our project?", "Say so before the gate rather than at it. Propose the equivalent that does fit, a decision tree in place of an issue tree for instance, and agree it with your advisor. The form can flex. What a reviewer needs to see cannot."],
+    ["What if a suggested form does not fit our project?", "Raise it before the gate. Propose something that fits, such as a decision tree in place of an issue tree, and agree it with your advisor. You can change the form, but the reviewer still needs to see the same things."],
     ["Do we have to do the exercises?", "No. Use the project-type filter on each gate page, and skip anything that would not change your answer."],
     ["Can we work ahead?", "Yes, as long as you do not skip a gate. Teams often start the ghost deck during Stage 1. What you cannot do is build Stage 3 analysis on a problem statement nobody has reviewed."],
     ["What if we are asked to revise?", "You revise and come back, usually within a few days. Catching it at a gate costs far less than discovering it three weeks later."],
@@ -364,9 +364,9 @@ const PROCESS = {
 
   changed: [
     "Five gates with one set of numbers, matching across the slides and this site.",
-    "A short list of what you should have at each gate, instead of 50 to 60 checklist items.",
+    "A short list of what you should have at each gate. The old documents had 50 to 60 checklist items.",
     "Everything else became a menu of exercises, tagged by the kind of project it suits.",
-    "What you should have sits at the top of each gate rather than the bottom.",
+    "What you should have now sits at the top of each gate page. It used to be at the bottom.",
     "A library of vetted sources, so teams can learn a tool at the moment they need it.",
   ],
 };

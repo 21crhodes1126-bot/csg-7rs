@@ -80,8 +80,9 @@
       <section class="home-hero"><div class="glow"></div>${geoSvg()}
         <div class="wrap">
           <div class="rise">
-            <span class="label"><b>Cougar Strategy Group</b> &nbsp;·&nbsp; Engagement operating model</span>
-            <h1>Four stages.<br>Five gates.<br><em>One answer the client acts on.</em></h1>
+            <span class="label"><b>Cougar Strategy Group</b></span>
+            <h1>The 7<em>R</em>s engagement model</h1>
+            <p class="lede">The model has four stages, with five gates between them. Three habits run through all of it.</p>
           </div>
         </div>
       </section>
@@ -104,9 +105,9 @@
       </div></section>
 
       <section class="strip"><div class="wrap">
-        <div class="item"><div class="big">20–30<em>′</em></div><h3>Gate review</h3><p>A working session with your faculty advisor. The questions are published on every gate. <a href="#how">How it works →</a></p></div>
+        <div class="item"><div class="big">20-30<em>′</em></div><h3>Gate review</h3><p>A working session with your faculty advisor. The questions are published on every gate. <a href="#how">How it works →</a></p></div>
         <div class="item"><div class="big"><em>You</em></div><h3>Choose the method</h3><p>The exercises are a menu, tagged by the kind of project you are running.</p></div>
-        <div class="item"><div class="big">1</div><h3>Result</h3><p>A recommendation the client understands, owns and acts on. Everything here points at that.</p></div>
+        <div class="item"><div class="big">1</div><h3>Result</h3><p>Every gate builds toward one recommendation the client can act on.</p></div>
       </div></section>`;
 
     let sel = store.get("home:sel") || "gate1";
@@ -148,7 +149,7 @@
           <p class="obj rise d2">${esc(g.objective)}</p>
           <div class="facts rise d3">
             <div><span>Time</span><b>MBA ${esc(g.duration.mba)} · EMBA ${esc(g.duration.emba)}</b></div>
-            <div><span>Review</span><b>Faculty advisor, 20–30 min</b></div>
+            <div><span>Review</span><b>Faculty advisor, 20 to 30 min</b></div>
           </div>
           <nav class="secnav rise d4" aria-label="On this page">
             ${sections.map(([id, name, cnt], i) => `<a href="#${g.key}" data-sec="${id}"><i>${i + 1}</i><span>${name}</span><span class="cnt">${cnt}</span></a>`).join("")}
@@ -172,7 +173,7 @@
           </section>
 
           <section id="have">
-            <div class="sec-head"><i>2</i><h2>What you should have</h2><p>Things to have worked out by the review. The forms below are suggestions, not rules: one document that covers them well beats three that do not. Tick them off as you go; progress stays in this browser.</p></div>
+            <div class="sec-head"><i>2</i><h2>What you should have</h2><p>These are the things to have worked out by the review. The forms are suggestions. One document that covers them well beats three that don't. Tick them off as you go, and your progress is saved in this browser.</p></div>
             <div class="sec-body">
               <div class="ledger">
                 ${g.deliverables.map((d, i) => `
@@ -188,7 +189,7 @@
                 </div>`).join("")}
               </div>
               <div class="ledger-foot">
-                <span>Talked through with your faculty advisor in a 20–30 minute review.</span>
+                <span>You'll talk these through with your faculty advisor in a 20 to 30 minute review.</span>
                 <button class="ghost" data-prompt title="Copies a briefing for ChatGPT or Claude. Never paste client data.">Copy AI prompt</button>
                 <button class="ghost" data-print title="Opens your browser's print dialog. Choose Save as PDF to keep a copy.">Print or save as PDF</button>
                 <button class="reset" data-reset>Reset progress</button>
@@ -203,7 +204,7 @@
           </section>
 
           <section id="exercises">
-            <div class="sec-head"><i>3</i><h2>Exercises that help</h2><p>None are required. Pick what gets your kind of project to strong work.</p></div>
+            <div class="sec-head"><i>3</i><h2>Exercises that help</h2><p>None are required. Pick the ones that fit your kind of project.</p></div>
             <div class="sec-body">
               <div class="filter" role="group" aria-label="Filter exercises by project type">
                 <button aria-pressed="true" data-fit="*">All</button>
@@ -218,7 +219,7 @@
           </section>
 
           <section id="tools">
-            <div class="sec-head"><i>4</i><h2>Learn the tools</h2><p>The few that matter most here. The full set lives in the <a href="#library">library</a>.</p></div>
+            <div class="sec-head"><i>4</i><h2>Learn the tools</h2><p>These are the few that matter most at this gate. The full set is in the <a href="#library">library</a>.</p></div>
             <div class="sec-body"><div class="lib">${g.learn.map(libRow).join("")}</div></div>
           </section>
 
@@ -293,7 +294,7 @@
     app.innerHTML = `<div class="guide">
       <span class="label rise"><b>The three habits</b> &nbsp;·&nbsp; Looked for at every gate</span>
       <h1 class="rise d1">Roles, Relationship, Refine</h1>
-      <p class="lede rise d2">Three of the seven R's are not stages. They run through all four, and a reviewer looks for evidence of each one at every gate.</p>
+      <p class="lede rise d2">Three of the seven R's are habits. They run through all four stages, and a reviewer looks for evidence of each one at every gate.</p>
       ${HABITS.map((h) => `<section class="habit" id="${h.key}">
         <h2><em>R</em>${esc(h.name.slice(1))}<small>${esc(h.full)}</small></h2>
         <p class="lede">${esc(h.lead)}</p>
@@ -316,13 +317,13 @@
         <div class="ov-gates">${st.gates.map((n) => { const g = GATES[n - 1]; return `<a href="#${g.key}"><span class="n">${g.num}</span><span class="b"><b>${esc(g.title)}</b><small>${esc(g.objective)}</small><em>${g.deliverables.map((d) => d.name).join(" · ")}</em></span><span class="arr">→</span></a>`; }).join("")}</div>
       </div>`).join("");
     app.innerHTML = `<div class="guide">
-      <span class="label rise"><b>Guide</b> &nbsp;·&nbsp; Start here with a question</span>
+      <span class="label rise"><b>Guide</b> &nbsp;·&nbsp; The whole process on one page</span>
       <h1 class="rise d1">${esc(PROCESS.title)}</h1>
       <p class="lede rise d2">${esc(PROCESS.lead)}</p>
 
       <section><div class="sec-head"><i>1</i><h2>The whole process, start to finish</h2></div>
         <div class="overview">${overview}</div>
-        <p class="ov-foot">About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 is the one that cannot slip; everything after it moves when the problem is not defined.</p>
+        <p class="ov-foot">About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 can't slip. If the problem isn't defined, everything after it moves.</p>
       </section>
 
       <section><div class="sec-head"><i>2</i><h2>What a gate is</h2></div>
@@ -352,7 +353,7 @@
     app.innerHTML = `<div class="guide">
       <span class="label rise"><b>Library</b> &nbsp;·&nbsp; ${Object.keys(RESOURCES).length} vetted sources</span>
       <h1 class="rise d1">Where to learn the tools</h1>
-      <p class="lede rise d2">Grouped by what you are trying to do rather than by gate, because the same source often helps at three of them. Each opens in a new tab.</p>
+      <p class="lede rise d2">Sources are grouped by task, since the same one often helps at three gates. Each opens in a new tab.</p>
       ${TOPICS.map(([id, name], i) => { const ids = Object.keys(RESOURCES).filter((k) => RESOURCES[k].topic === id); return ids.length ? `<section><div class="sec-head"><i>${i + 1}</i><h2>${esc(name)}</h2></div><div class="lib">${ids.map(libRow).join("")}</div></section>` : ""; }).join("")}
       <section class="ai"><div class="sec-head"><i>${TOPICS.length + 1}</i><h2>${esc(AI_INTRO.title)}</h2><p>${esc(AI_INTRO.lead)} To give an AI tool the whole model at once, share the <a href="llms.txt">plain-text version</a> of this site.</p></div>
         <p class="warn"><b>One hard rule.</b> ${esc(AI_INTRO.rule)}</p>

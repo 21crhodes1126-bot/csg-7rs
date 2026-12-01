@@ -1,6 +1,6 @@
-# The 7Rs — the engagement model of Cougar Strategy Group (BYU Marriott School of Business)
+# The 7Rs: the engagement model of Cougar Strategy Group (BYU Marriott School of Business)
 
-> Every CSG engagement runs the same arc. Four stages of work, with a gate between each one. A gate is a checkpoint rather than an exam. You show your faculty advisor what the team has worked out, talk it through for twenty to thirty minutes, and together decide whether the next stage can safely start.
+> Every CSG engagement runs the same arc. There are four stages of work, with a gate between each one. A gate is a working checkpoint. You show your faculty advisor what the team has worked out, talk it through for twenty to thirty minutes, and together decide whether the next stage can safely start.
 
 This is the complete plain-text version of https://21crhodes1126-bot.github.io/csg-7rs/. The site itself renders through JavaScript, so this file is the reliable source for any tool reading the model. It covers all seven R's, all five gates, what a team should have at each one, the questions a review may cover, the exercises on offer, and the reference library.
 
@@ -11,33 +11,33 @@ Cougar Strategy Group (CSG) is a student-led consulting group at BYU's Marriott 
 Four of the R's are stages, and every project moves through them in order. The other three are habits that run through all four. The five gates are the checkpoints between the stages. A gate is a 20 to 30 minute review with your faculty advisor. You go over what your team has worked out and decide together whether the next stage can start.
 
 Four stages, run in order:
-- **Recognize** — Define the real problem.
-- **Research** — Plan, then find the answer.
-- **Recommend** — Build a plan the client can run.
-- **Retain** — Deliver it. Keep the client.
+- **Recognize**: Define the real problem.
+- **Research**: Plan, then find the answer.
+- **Recommend**: Build a plan the client can run.
+- **Retain**: Deliver it. Keep the client.
 
 Three habits, running through all four stages:
-- **Roles** — Everyone owns a part.
-- **Relationship** — No client surprises.
-- **Refine** — The story sharpens every gate.
+- **Roles**: Everyone owns a part.
+- **Relationship**: No client surprises.
+- **Refine**: The story sharpens every gate.
 
 ## The arc at a glance
 
-About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 is the one that cannot slip; everything after it moves when the problem is not defined.
+About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 can't slip. If the problem isn't defined, everything after it moves.
 
-**Stage 1 · Recognize** (3–4 weeks) — Define the real problem
-  - Gate 1: Define the problem — Leave with a problem the client agrees with, a first answer, and a map of what to prove.
-**Stage 2 · Research** (5 weeks) — Plan, then prove
-  - Gate 2: Plan the work — Decide what you will prove, what would disprove it, who owns each test, and what the deck will say.
-  - Gate 3: Find the answer — Run the tests, decide which hypotheses survive, and say what it all means in one page.
-**Stage 3 · Recommend** (2 weeks) — Build the path forward
-  - Gate 4: Build the recommendation — Turn findings into real options, choose with the client, and make the chosen path runnable.
-**Stage 4 · Retain** (2 weeks) — Deliver and stay
-  - Gate 5: Deliver and stay — Present so the client acts, leave them equipped to continue, and open the door to the next engagement.
+**Stage 1 · Recognize** (3 to 4 weeks): Define the real problem
+  - Gate 1: Define the problem. Leave with a problem the client agrees with, a first answer, and a map of what to prove.
+**Stage 2 · Research** (5 weeks): Plan, then prove
+  - Gate 2: Plan the work. Decide what you will prove, what would disprove it, who owns each test, and what the deck will say.
+  - Gate 3: Find the answer. Run the tests, decide which hypotheses survive, and say what it all means in one page.
+**Stage 3 · Recommend** (2 weeks): Build the path forward
+  - Gate 4: Build the recommendation. Turn findings into real options, choose with the client, and make the chosen path runnable.
+**Stage 4 · Retain** (2 weeks): Deliver and stay
+  - Gate 5: Deliver and stay. Present so the client acts, leave them equipped to continue, and open the door to the next engagement.
 
 ## The five gates
 
-A gate is a checkpoint between two stages, not an exam. A team shows its faculty advisor (Paul Godfrey or Troy Nielson) what it has worked out, talks it through for twenty to thirty minutes, and together they decide whether the next stage can safely start. There is no checklist to submit. How a team shows its work is up to the team: one document that covers everything well beats three that do not.
+A gate is a working checkpoint between two stages. A team shows its faculty advisor (Paul Godfrey or Troy Nielson) what it has worked out, talks it through for twenty to thirty minutes, and together they decide whether the next stage can safely start. There is no checklist to submit. How a team shows its work is up to the team: one document that covers everything well beats three that do not.
 
 ### Gate 1: Define the problem
 
@@ -45,7 +45,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 - Time: MBA 3 weeks, EMBA 4 weeks
 - Objective: Leave with a problem the client agrees with, a first answer, and a map of what to prove.
 
-**Purpose.** Clients hire us with a symptom in hand. Sales are flat, turnover is up, a competitor keeps winning deals. Gate 1 is where you turn that into a problem worth solving. Everything downstream inherits what you decide here, so a week spent sharpening the question saves a month of research nobody can use.
+**Purpose.** Clients hire us with a symptom in hand. Sales are flat, turnover is up, a competitor keeps winning deals. At Gate 1 you turn that into a problem worth solving. Everything downstream inherits what you decide here, so a week spent sharpening the question saves a month of research nobody can use.
 
 **What this gate settles:**
 - What the real problem is, in words the client agrees with
@@ -56,26 +56,26 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 **What the team should have:**
 
 1. **Problem statement** (suggested form: One page). The question in one sentence. What it is costing the client, what is in and out of scope, the constraints you have to respect, and who makes the decision.
-   A good one: Someone outside the team could read it and say what "solved" means. The client has read it and agreed, or you have noted what they changed. It names a cause or a decision, not a symptom.
+   A good one: Someone outside the team could read it and say what "solved" means. The client has read it and agreed, or you have noted what they changed. It names the cause or the decision behind the symptom.
 2. **SCQA with a day-one answer** (suggested form: One slide). Situation, Complication, Question, Answer. The Question matches your problem statement word for word, and the Answer is your best guess today.
    A good one: It fits on one slide in the CSG template. The Answer is a real claim that could turn out to be wrong. You can say what evidence would change it.
 3. **Issue tree with hypotheses** (suggested form: One page, three levels or more). The question broken into branches that do not overlap and together cover it, ending in things a person could go and test.
    A good one: Each end branch is a question one person could answer. Branches do not overlap and nothing obvious is missing. The branches you plan to test first are marked.
 
-**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.
+**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.
 - Is this the problem, or a symptom of it?
 - What did the sponsor say when you read them the problem statement?
 - What would convince you your day-one answer is wrong?
 
 **Exercises that help.** None are required. They are a menu, tagged by the kind of project.
-- Interview the sponsor and two people who live with the problem (Every project). Ask for the story, not the diagnosis. Map who owns the problem, who feels it, and who decides.
+- Interview the sponsor and two people who live with the problem (Every project). Ask them to tell you what happened, and save their diagnosis for later. Map who owns the problem, who feels it, and who decides.
 - Run 5 Whys on the headline symptom (Every project). Start with the client's own words. Stop where the answer becomes something they could actually change.
 - Write three competing problem statements, keep one (Every project). A cost problem, a growth problem, a capability problem. Two sentences on why the other two lose.
 - Size the problem (Every project). Dollars, hours or customers per year. Order of magnitude is fine. Show your assumptions.
 - List the assumptions (Every project). Two lists. What the client assumes about the problem, and what would have to be true for this to be the problem at all.
 - Build a one-page company snapshot (Established companies). History, what they sell and to whom, recent moves, financial health, who runs the relevant unit.
 - Scan the industry (Analytical and market projects). Five Forces, a PEST pass, the closest competitors. Keep only what changes how you see the problem.
-- Talk to customers (Startups and open-ended projects). Five to eight short conversations about what people did, not what they say they would do.
+- Talk to customers (Startups and open-ended projects). Five to eight short conversations about what people did in the past.
 - Walk the process (Operations and service projects). A site visit, or half a day beside the people doing the work. Problems look different on the floor.
 - Draft the final slide headline today (Every project). It will be wrong. Writing it anyway shows you what you would need to know to make it right.
 
@@ -87,7 +87,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 - Time: MBA 2 weeks, EMBA 2 weeks
 - Objective: Decide what you will prove, what would disprove it, who owns each test, and what the deck will say.
 
-**Purpose.** Research without a plan produces a pile of facts and a scramble at the end to make them mean something. Gate 2 is where you decide what you are trying to prove and how you would know if you were wrong, before anyone collects anything. Teams that plan well finish the research stage early.
+**Purpose.** Research without a plan produces a pile of facts and a scramble at the end to make them mean something. At Gate 2 you decide what you are trying to prove and how you would know if you were wrong, before anyone collects anything. Teams that plan well finish the research stage early.
 
 **What this gate settles:**
 - Which hypotheses are worth testing, and which branches you dropped
@@ -99,19 +99,19 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 
 1. **Hypothesis and test plan** (suggested form: One page or a table). For every hypothesis you kept: the data you need, the test you will run, what result supports it, what result kills it, who owns it, and the date.
    A good one: Every hypothesis has a written condition that would refute it. There are no more tests than the team can run in the time. Requests for client data have already gone out.
-2. **Ghost deck** (suggested form: 10–15 slides, titles and sketches). The final presentation drafted now, as slide titles in order with hand-sketched charts. This is the deck the client sees at every check-in from here on.
+2. **Ghost deck** (suggested form: 10 to 15 slides, titles and sketches). The final presentation drafted now, as slide titles in order with hand-sketched charts. This is the deck the client sees at every check-in from here on.
    A good one: Reading only the titles tells the whole argument. Every slide traces back to a hypothesis or to the SCQA. The client has seen it and you recorded their reaction.
 3. **Workplan** (suggested form: One page). The timeline to Gate 3, who owns which workstream, the client meeting cadence, and how the team will work.
    A good one: Every team member owns at least one hypothesis. The findings preview with the client is booked. Today's Answer is updated and dated.
 
-**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.
+**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.
 - Which hypothesis, if it fails, changes your recommendation the most?
 - Read me your slide titles. Does the argument still hold if one of them turns out false?
 - What have you asked the client for, and when did you ask?
 
 **Exercises that help.** None are required. They are a menu, tagged by the kind of project.
 - Prune the issue tree to what moves the answer (Every project). Rank the end branches by how much they would change the recommendation and how hard they are to test. Keep a handful.
-- Write the refutation for every hypothesis (Every project). If you cannot name data that would make you drop it, you have a belief rather than a hypothesis.
+- Write the refutation for every hypothesis (Every project). If you cannot name data that would make you drop it, it's a belief. A hypothesis can be proven wrong.
 - Match the method to the question (Every project). Interviews answer why and how. Surveys answer how many. Financials and operating data answer how much. Pick the cheapest method that can settle the question.
 - Sketch every exhibit with made-up numbers (Every project). Label the axes. If you cannot draw the chart, you do not yet know what data you need.
 - Inventory the data (Every project). What the client already has, what is public, what you have to create. Request the first group this week.
@@ -129,7 +129,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 - Time: MBA 3 weeks, EMBA 3 weeks
 - Objective: Run the tests, decide which hypotheses survive, and say what it all means in one page.
 
-**Purpose.** This is the longest stretch of real work in the engagement, and the easiest place to lose the thread. Teams collect more than they can use and grow attached to one striking chart. Gate 3 brings it back to a single question: what do you know now that you did not know three weeks ago?
+**Purpose.** This is the longest stretch of real work in the engagement, and the easiest place to lose the thread. Teams collect more than they can use and grow attached to one striking chart. Gate 3 brings it back to a single question. What do you know now that you did not know three weeks ago?
 
 **What this gate settles:**
 - Which hypotheses survived the evidence, and which did not
@@ -144,7 +144,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 2. **Evidence deck** (suggested form: Draft of the final deck). The ghost deck with real exhibits in place. Titles rewritten to match what the data actually showed, sources on every slide, refuted material moved to the appendix.
    A good one: The titles still read as one argument when read alone. Every chart has a source and makes a single point. Someone other than the author has checked each conclusion.
 
-**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.
+**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.
 - Which hypothesis did the evidence kill, and what did you do with that slide?
 - Pick any chart and walk me through it. What else could explain that pattern?
 - What surprised you?
@@ -167,7 +167,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 - Time: MBA 2 weeks, EMBA 2 weeks
 - Objective: Turn findings into real options, choose with the client, and make the chosen path runnable.
 
-**Purpose.** A finding is not a recommendation. The client does not need to hear that onboarding takes forty days. They need to know what to do about it, in what order, and what it will take. Gate 4 turns evidence into a decision they can make and a plan they can start on Monday.
+**Purpose.** A finding tells the client what is true. A recommendation tells them what to do. If onboarding takes forty days, the client needs to know what to do about it, in what order, and what it will take. Gate 4 turns evidence into a decision they can make and a plan they can start on Monday.
 
 **What this gate settles:**
 - The options worth considering, and why the others were dropped
@@ -178,13 +178,13 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 **What the team should have:**
 
 1. **Options matrix** (suggested form: One slide plus backup). Four to six genuinely different options placed on impact against the client's capacity to do them, with the evidence behind each placement.
-   A good one: Options differ in kind, not by degree. Each placement cites a finding from Gate 3. The two or three you took to the client are marked, with their choice.
+   A good one: Each option takes a different approach. Two sizes of the same idea count as one option. Each placement cites a finding from Gate 3. The two or three you took to the client are marked, with their choice.
 2. **Final deck** (suggested form: Client-ready). An answer-first summary, the recommendations with sequence, resources and risks, and an appendix that lets the client read the work without you in the room.
    A good one: Problem to proof to prescription reads straight through without narration. Each recommendation says what to do, who does it, and by when. Another CSG team has reviewed it and you acted on the feedback.
 3. **Implementation and risk plan** (suggested form: Two or three slides). The first ninety days, who champions it, budget and headcount, two or three measures, the main risks, and whether each recommendation survives after you leave.
-   A good one: A named client role owns each recommendation. The measures are few, specific and already trackable. Anything unlikely to last six months is flagged, not hidden.
+   A good one: A named client role owns each recommendation. The measures are few, specific and already trackable. Anything unlikely to last six months is flagged openly.
 
-**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.
+**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.
 - Pick a recommendation. Which finding does it rest on?
 - What should the client do first, and why that first?
 - Who inside the client owns this after you leave?
@@ -208,7 +208,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 - Time: MBA 2 weeks, EMBA 2 weeks
 - Objective: Present so the client acts, leave them equipped to continue, and open the door to the next engagement.
 
-**Purpose.** Three months of work ride on one hour in a room. Gate 5 is where the client decides whether to act, so the job here is to be useful. That means a presentation the room can follow, a document that stands up without you, and a clear handoff of who does what next. It is also where the next engagement starts.
+**Purpose.** Three months of work ride on one hour in a room. At Gate 5 the client decides whether to act, so your job here is to be useful. That means a presentation the room can follow, a document that stands up without you, and a clear handoff of who does what next. The next engagement starts here too.
 
 **What this gate settles:**
 - That the decision-makers heard the recommendation and understood it
@@ -225,7 +225,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 3. **Close-out** (suggested form: Checklist with evidence). Testimonial and satisfaction survey requested, referrals recorded, thank-you book delivered, files archived, peer evaluations and reflections submitted.
    A good one: Everything is in the team's Teams folder and nothing is in a personal drive. Each reflection names one thing the person would do differently.
 
-**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.
+**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.
 - What did the sponsor say in the pre-wire, and what did you change?
 - If the client does only one thing from this deck, what should it be?
 - Who follows up in ninety days, and is it on their calendar?
@@ -245,7 +245,7 @@ A gate is a checkpoint between two stages, not an exam. A team shows its faculty
 
 These are not stages. They run through all four stages, and a reviewer looks for evidence of each at every gate.
 
-### Roles — Team roles and responsibilities
+### Roles: Team roles and responsibilities
 
 A good process does not rescue a team that has not decided who does what. CSG teams use five working roles. One person can hold two, and they can rotate, but every role needs a name beside it from the first week.
 
@@ -260,17 +260,17 @@ What a reviewer looks for:
 - Gate 1: Roles assigned, a standing meeting set, one team activity done, a short charter on how you will work.
 - Gate 2: Everyone owns at least one hypothesis and can say how it feeds the answer.
 - Gate 3: Work delivered on time, a second reader on every conclusion, and a challenge session held.
-- Gate 4: Each person can point to their contribution. Dissent is recorded rather than suppressed. Disagreeing and committing is a skill.
+- Gate 4: Each person can point to their contribution. Dissent is written down and kept. Disagreeing and committing is a skill.
 - Gate 5: Peer evaluations, reflections and the retrospective are done.
 
-### Relationship — Trust-based client relationship
+### Relationship: Trust-based client relationship
 
 The client should never be surprised by anything they hear at the end. Trust gets built in the weekly meeting, by showing the current deck every time, and by telling the client what you are seeing while they can still shape it.
 
 Weekly habits:
 - Open every meeting with Today's Answer, then status, then what you need from them.
 - Put a source on every slide. The client will check.
-- Listen to understand rather than to reply. Ask one more question than feels natural.
+- Listen to understand the other person before you plan your reply. Ask one more question than feels natural.
 - Know the client as a person: their background, what else is on their plate.
 - Say early that this could be the first of several engagements.
 
@@ -281,15 +281,15 @@ What a reviewer looks for:
 - Gate 4: Two or three options reviewed with the sponsor, and the final audience confirmed.
 - Gate 5: Pre-wire, presentation, follow-up date, testimonial, referral.
 
-### Refine — Refine the story and deliverable
+### Refine: Refine the story and deliverable
 
-The deck is not something you make at the end. It is the running record of the team's thinking, started in week one as a ghost deck and sharpened at every gate. If the story cannot be told from the slide titles alone, it is not finished.
+The deck is the running record of the team's thinking. You start it in week one as a ghost deck and sharpen it at every gate. If the story cannot be told from the slide titles alone, it is not finished.
 
 Weekly habits:
 - Every title is a sentence with a point. "Overview" is not a title.
 - One idea per slide, one exhibit that proves it, a source line underneath.
 - Lead with the answer. The room can always ask for the backup.
-- Use the CSG template from the first draft, not the last.
+- Use the CSG template from the first draft onward.
 - Read the titles aloud in order before every client meeting.
 
 What a reviewer looks for:
@@ -323,20 +323,20 @@ After:
 
 ## Five rules of thumb
 
-- **Define before you research** — A week spent sharpening the question saves a month of analysis nobody can use.
-- **Prune before you plan** — A team of five can test six to eight hypotheses well in three weeks. Pick those and park the rest.
-- **Keep the hypothesis in front of you** — Start every working session by saying which hypothesis it serves. If the work serves none, stop.
-- **Let the findings change the story** — When the evidence contradicts the ghost deck, the deck is what changes.
-- **Show the client early and often** — Anything they see for the first time at the final presentation is a failure of the process, not of the work.
+- **Define before you research**: A week spent sharpening the question saves a month of analysis nobody can use.
+- **Prune before you plan**: A team of five can test six to eight hypotheses well in three weeks. Pick those and park the rest.
+- **Keep the hypothesis in front of you**: Start every working session by saying which hypothesis it serves. If the work serves none, stop.
+- **Let the findings change the story**: When the evidence contradicts the ghost deck, the deck is what changes.
+- **Show the client early and often**: Anything they see for the first time at the final presentation is a failure of the process.
 
 ## How CSG's values show up
 
-CSG has four values, each expressed through two behaviors. They are not decoration on this process. They are how the work gets judged, in your reviews and by the client.
+CSG has four values, each expressed through two behaviors. Your reviews and the client both judge the work against them.
 
-- **Christ-Centered** (Be teachable · Have integrity) — Ask for help early. Never present a number you have not checked yourself.
-- **Accountable** (Take ownership · Be transparent) — Every workstream has a name on it, and the client hears bad news from you first.
-- **People-Focused** (Collaborate · Practice empathy) — The quietest person on the team gets asked. The client's constraints are treated as real.
-- **Professional** (Be resourceful · Think strategically) — When the data is not there, find a proxy. When the answer is obvious, say so and move on.
+- **Christ-Centered** (Be teachable · Have integrity): Ask for help early. Never present a number you have not checked yourself.
+- **Accountable** (Take ownership · Be transparent): Every workstream has a name on it, and the client hears bad news from you first.
+- **People-Focused** (Collaborate · Practice empathy): The quietest person on the team gets asked. The client's constraints are treated as real.
+- **Professional** (Be resourceful · Think strategically): When the data is not there, find a proxy. When the answer is obvious, say so and move on.
 
 ## Questions teams ask
 
@@ -344,7 +344,7 @@ CSG has four values, each expressed through two behaviors. They are not decorati
 Whichever faculty advisor is assigned to your engagement, Paul or Troy. They are also the first call when the team is stuck between gates.
 
 **What if a suggested form does not fit our project?**
-Say so before the gate rather than at it. Propose the equivalent that does fit, a decision tree in place of an issue tree for instance, and agree it with your advisor. The form can flex. What a reviewer needs to see cannot.
+Raise it before the gate. Propose something that fits, such as a decision tree in place of an issue tree, and agree it with your advisor. You can change the form, but the reviewer still needs to see the same things.
 
 **Do we have to do the exercises?**
 No. Use the project-type filter on each gate page, and skip anything that would not change your answer.
@@ -361,9 +361,9 @@ In your team's channel in Teams, under the folder structure you agreed at Gate 1
 ## What changed from the July 2026 stage gate documents
 
 - Five gates with one set of numbers, matching across the slides and this site.
-- A short list of what you should have at each gate, instead of 50 to 60 checklist items.
+- A short list of what you should have at each gate. The old documents had 50 to 60 checklist items.
 - Everything else became a menu of exercises, tagged by the kind of project it suits.
-- What you should have sits at the top of each gate rather than the bottom.
+- What you should have now sits at the top of each gate page. It used to be at the bottom.
 - A library of vetted sources, so teams can learn a tool at the moment they need it.
 
 ## Library
@@ -371,46 +371,46 @@ In your team's channel in Teams, under the folder structure you agreed at Gate 1
 Vetted sources, grouped by what a team is trying to do.
 
 ### Defining the problem
-- [Are You Solving the Right Problems?](https://hbr.org/2017/01/are-you-solving-the-right-problems) — Article, Harvard Business Review, Thomas Wedell-Wedellsborg. Seven ways to reframe a problem before you commit to solving it. Read it in week one.
-- [Issue Trees: What Are They and How Do You Use Them?](https://strategyu.co/issue-tree) — Article, StrategyU, Paul Millerd. How to break a question into branches, with worked examples. The clearest short guide we found.
-- [5 Whys](https://www.mindtools.com/a3mi00v/5-whys) — Article, MindTools, MindTools. Ten minutes. Turns a symptom into something the client could actually change.
-- [The Five Competitive Forces That Shape Strategy](https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy) — Article, Harvard Business Review, Michael E. Porter. Porter's own update, not a summary of it. Use it when industry structure is part of the problem.
-- [Powerful Problem Solving](https://www.powerful-problem-solving.com/) — Site, Powerful Problem Solving, Arnaud Chevallier, IMD. Short pieces on framing problems and building diagnostic trees. A second voice on the same tools.
+- [Are You Solving the Right Problems?](https://hbr.org/2017/01/are-you-solving-the-right-problems): Article, Harvard Business Review, Thomas Wedell-Wedellsborg. Seven ways to reframe a problem before you commit to solving it. Read it in week one.
+- [Issue Trees: What Are They and How Do You Use Them?](https://strategyu.co/issue-tree): Article, StrategyU, Paul Millerd. How to break a question into branches, with worked examples. The clearest short guide we found.
+- [5 Whys](https://www.mindtools.com/a3mi00v/5-whys): Article, MindTools, MindTools. Ten minutes. Turns a symptom into something the client could actually change.
+- [The Five Competitive Forces That Shape Strategy](https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy): Article, Harvard Business Review, Michael E. Porter. Porter's own updated version of the Five Forces. Use it when industry structure is part of the problem.
+- [Powerful Problem Solving](https://www.powerful-problem-solving.com/): Site, Powerful Problem Solving, Arnaud Chevallier, IMD. Short pieces on framing problems and building diagnostic trees. A second voice on the same tools.
 
 ### Structuring and planning
-- [Problem Structuring and Hypothesis-Driven Consulting](https://thinkinsights.net/playbooks/problem-structuring-hypothesis-driven-consulting-playbook-issue-trees-mece) — Article, Think Insights, Think Insights. Issue tree versus hypothesis tree, and how to know when a branch is deep enough to stop.
-- [How to master the seven-step problem-solving process](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process) — Article, McKinsey Quarterly, McKinsey, 2019. The full arc from defining a problem to communicating the answer. Useful context for the whole model.
-- [Bulletproof Problem Solving](https://bulletproofproblemsolving.com/) — Book, Conn and McLean, Charles Conn and Robert McLean. Thirty worked examples of logic trees. Chapter 6 is a practical guide to picking an analysis.
+- [Problem Structuring and Hypothesis-Driven Consulting](https://thinkinsights.net/playbooks/problem-structuring-hypothesis-driven-consulting-playbook-issue-trees-mece): Article, Think Insights, Think Insights. Issue tree versus hypothesis tree, and how to know when a branch is deep enough to stop.
+- [How to master the seven-step problem-solving process](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-to-master-the-seven-step-problem-solving-process): Article, McKinsey Quarterly, McKinsey, 2019. The full arc from defining a problem to communicating the answer. Useful context for the whole model.
+- [Bulletproof Problem Solving](https://bulletproofproblemsolving.com/): Book, Conn and McLean, Charles Conn and Robert McLean. Thirty worked examples of logic trees. Chapter 6 is a practical guide to picking an analysis.
 
 ### Interviews, surveys and data
-- [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) — Article, Nielsen Norman Group, Maria Rosala and Kara Pernice. How to plan, run and write up an interview so it produces evidence instead of opinions.
-- [The Surprising Power of Questions](https://hbr.org/2018/05/the-surprising-power-of-questions) — Article, Harvard Business Review, Alison Wood Brooks and Leslie K. John. Which questions get people to tell you what is really going on, and what order to ask them in.
-- [The Mom Test](https://www.momtestbook.com/) — Book, Rob Fitzpatrick, Rob Fitzpatrick. How to ask about past behavior rather than future promises. Essential if your client is a startup.
-- [Writing Survey Questions](https://www.pewresearch.org/our-methods/u-s-surveys/writing-survey-questions/) — Guide, Pew Research Center, Pew Research Center. Read this before a survey goes out. It will catch the leading and double-barreled questions.
-- [Reading and Understanding Financial Statements](https://online.hbs.edu/blog/post/how-to-read-financial-statements) — Article, HBS Online, Harvard Business School Online. Enough to size a problem in dollars and judge whether the client can afford your recommendation.
+- [User Interviews 101](https://www.nngroup.com/articles/user-interviews/): Article, Nielsen Norman Group, Maria Rosala and Kara Pernice. How to plan, run and write up an interview so it produces evidence you can use.
+- [The Surprising Power of Questions](https://hbr.org/2018/05/the-surprising-power-of-questions): Article, Harvard Business Review, Alison Wood Brooks and Leslie K. John. Which questions get people to tell you what is really going on, and what order to ask them in.
+- [The Mom Test](https://www.momtestbook.com/): Book, Rob Fitzpatrick, Rob Fitzpatrick. How to ask about what people have already done, which tells you more than what they promise. Essential if your client is a startup.
+- [Writing Survey Questions](https://www.pewresearch.org/our-methods/u-s-surveys/writing-survey-questions/): Guide, Pew Research Center, Pew Research Center. Read this before a survey goes out. It will catch the leading and double-barreled questions.
+- [Reading and Understanding Financial Statements](https://online.hbs.edu/blog/post/how-to-read-financial-statements): Article, HBS Online, Harvard Business School Online. Enough to size a problem in dollars and judge whether the client can afford your recommendation.
 
 ### Story and slides
-- [The Minto Pyramid Principle](https://www.barbaraminto.com/) — Site, Barbara Minto, Barbara Minto. Where SCQA comes from. State the answer, then group the support beneath it.
-- [Consultant Explains the Pyramid Principle](https://www.youtube.com/watch?v=elMPIxLYtoc) — Video, Analyst Academy, Analyst Academy. Ten minutes, with slides on screen. The fastest way to see answer-first structure in action.
-- [How to Write Slide Action Titles](https://slideworks.io/resources/how-to-write-action-titles-like-mckinsey) — Article, Slideworks, Slideworks. The single habit that most improves a deck. Every title states the takeaway, not the topic.
-- [Storytelling with Data](https://www.storytellingwithdata.com/) — Site, Storytelling with Data, Cole Nussbaumer Knaflic. Before and after examples of real charts. Use it when a slide has data but no message.
-- [Structure Your Presentation Like a Story](https://hbr.org/2012/10/structure-your-presentation-li) — Article, Harvard Business Review, Nancy Duarte. What is, what could be, and the gap between. Useful when the deck is accurate but flat.
+- [The Minto Pyramid Principle](https://www.barbaraminto.com/): Site, Barbara Minto, Barbara Minto. Where SCQA comes from. State the answer, then group the support beneath it.
+- [Consultant Explains the Pyramid Principle](https://www.youtube.com/watch?v=elMPIxLYtoc): Video, Analyst Academy, Analyst Academy. Ten minutes, with slides on screen. The fastest way to see answer-first structure in action.
+- [How to Write Slide Action Titles](https://slideworks.io/resources/how-to-write-action-titles-like-mckinsey): Article, Slideworks, Slideworks. The single habit that most improves a deck. Every title states the takeaway.
+- [Storytelling with Data](https://www.storytellingwithdata.com/): Site, Storytelling with Data, Cole Nussbaumer Knaflic. Before and after examples of real charts. Use it when a slide has data but no message.
+- [Structure Your Presentation Like a Story](https://hbr.org/2012/10/structure-your-presentation-li): Article, Harvard Business Review, Nancy Duarte. What is, what could be, and the gap between. Useful when the deck is accurate but flat.
 
 ### Options, risk and implementation
-- [7 Brainstorming Rules](https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming) — Article, IDEO U, IDEO U. Rules that keep a team generating options instead of arguing about the first one.
-- [What Is a Decision Matrix?](https://asq.org/quality-resources/decision-matrix) — Article, ASQ, American Society for Quality. How to score options against weighted criteria without inventing precision you do not have.
-- [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem) — Article, Harvard Business Review, Gary Klein. A twenty-minute exercise that surfaces the risks nobody wants to raise in a normal meeting.
-- [Leading Change: Why Transformation Efforts Fail](https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail) — Article, Harvard Business Review, John P. Kotter. Eight reasons good recommendations die after the consultants leave. A checklist for your sequencing.
-- [The Balanced Scorecard](https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2) — Article, Harvard Business Review, Robert Kaplan and David Norton. How to pick a handful of measures that cover more than finance.
+- [7 Brainstorming Rules](https://www.ideou.com/blogs/inspiration/7-simple-rules-of-brainstorming): Article, IDEO U, IDEO U. Rules that keep a team generating options before anyone argues about the first one.
+- [What Is a Decision Matrix?](https://asq.org/quality-resources/decision-matrix): Article, ASQ, American Society for Quality. How to score options against weighted criteria without inventing precision you do not have.
+- [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem): Article, Harvard Business Review, Gary Klein. A twenty-minute exercise that surfaces the risks nobody wants to raise in a normal meeting.
+- [Leading Change: Why Transformation Efforts Fail](https://hbr.org/2007/01/leading-change-why-transformation-efforts-fail): Article, Harvard Business Review, John P. Kotter. Eight reasons good recommendations die after the consultants leave. A checklist for your sequencing.
+- [The Balanced Scorecard](https://hbr.org/1992/01/the-balanced-scorecard-measures-that-drive-performance-2): Article, Harvard Business Review, Robert Kaplan and David Norton. How to pick a handful of measures that cover more than finance.
 
 ### Presenting and the client
-- [How to Give a Killer Presentation](https://hbr.org/2013/06/how-to-give-a-killer-presentation) — Article, Harvard Business Review, Chris Anderson, TED. Framing, delivery and rehearsal, from the person who coaches TED speakers.
-- [The Art of Giving and Receiving Advice](https://hbr.org/2015/01/the-art-of-giving-and-receiving-advice) — Article, Harvard Business Review, David Garvin and Joshua Margolis. Why good advice gets rejected. Read it as the client's side of the table.
-- [What Great Listeners Actually Do](https://hbr.org/2016/07/what-great-listeners-actually-do) — Article, Harvard Business Review, Jack Zenger and Joseph Folkman. Listening to understand rather than to reply, described as behaviors you can copy.
+- [How to Give a Killer Presentation](https://hbr.org/2013/06/how-to-give-a-killer-presentation): Article, Harvard Business Review, Chris Anderson, TED. Framing, delivery and rehearsal, from the person who coaches TED speakers.
+- [The Art of Giving and Receiving Advice](https://hbr.org/2015/01/the-art-of-giving-and-receiving-advice): Article, Harvard Business Review, David Garvin and Joshua Margolis. Why good advice gets rejected. Read it as the client's side of the table.
+- [What Great Listeners Actually Do](https://hbr.org/2016/07/what-great-listeners-actually-do): Article, Harvard Business Review, Jack Zenger and Joseph Folkman. How to listen so you understand the other person, described as behaviors you can copy.
 
 ### Working as a team
-- [The Discipline of Teams](https://hbr.org/1993/03/the-discipline-of-teams-2) — Article, Harvard Business Review, Jon Katzenbach and Douglas Smith. What separates a team from a group of people assigned to the same project.
-- [Building a Psychologically Safe Workplace](https://www.youtube.com/watch?v=LhoLuui9gX8) — Video, TEDxHGSE, Amy Edmondson, Harvard Business School. Eleven minutes on why teams that admit mistakes early outperform teams that do not.
+- [The Discipline of Teams](https://hbr.org/1993/03/the-discipline-of-teams-2): Article, Harvard Business Review, Jon Katzenbach and Douglas Smith. What separates a team from a group of people assigned to the same project.
+- [Building a Psychologically Safe Workplace](https://www.youtube.com/watch?v=LhoLuui9gX8): Video, TEDxHGSE, Amy Edmondson, Harvard Business School. Eleven minutes on why teams that admit mistakes early outperform teams that do not.
 
 ## Using AI on a CSG engagement
 

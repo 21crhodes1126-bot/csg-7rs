@@ -18,7 +18,7 @@ const L = [];
 const p = (s = "") => L.push(s);
 const bullets = (arr) => arr.forEach((x) => p(`- ${x}`));
 
-p(`# The 7Rs — the engagement model of Cougar Strategy Group (BYU Marriott School of Business)`);
+p(`# The 7Rs: the engagement model of Cougar Strategy Group (BYU Marriott School of Business)`);
 p();
 p(`> ${c.PROCESS.lead}`);
 p();
@@ -32,25 +32,25 @@ p();
 p(c.SEVEN.lead);
 p();
 p(`Four stages, run in order:`);
-bullets(c.SEVEN.stages.map((s) => `**${s.word}** — ${s.gloss}`));
+bullets(c.SEVEN.stages.map((s) => `**${s.word}**: ${s.gloss}`));
 p();
 p(`Three habits, running through all four stages:`);
-bullets(c.SEVEN.habits.map((s) => `**${s.word}** — ${s.gloss}`));
+bullets(c.SEVEN.habits.map((s) => `**${s.word}**: ${s.gloss}`));
 p();
 
 p(`## The arc at a glance`);
 p();
-p(`About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 is the one that cannot slip; everything after it moves when the problem is not defined.`);
+p(`About 12 weeks end to end for MBA teams and 13 for EMBA. Stage 1 can't slip. If the problem isn't defined, everything after it moves.`);
 p();
 c.STAGES.forEach((st) => {
-  p(`**Stage ${st.num} · ${st.name}** (${st.weeks}) — ${st.tagline}`);
-  st.gates.forEach((n) => { const g = c.GATES[n - 1]; p(`  - Gate ${g.num}: ${g.title} — ${g.objective}`); });
+  p(`**Stage ${st.num} · ${st.name}** (${st.weeks}): ${st.tagline}`);
+  st.gates.forEach((n) => { const g = c.GATES[n - 1]; p(`  - Gate ${g.num}: ${g.title}. ${g.objective}`); });
 });
 p();
 
 p(`## The five gates`);
 p();
-p(`A gate is a checkpoint between two stages, not an exam. A team shows its faculty advisor (Paul Godfrey or Troy Nielson) what it has worked out, talks it through for twenty to thirty minutes, and together they decide whether the next stage can safely start. There is no checklist to submit. How a team shows its work is up to the team: one document that covers everything well beats three that do not.`);
+p(`A gate is a working checkpoint between two stages. A team shows its faculty advisor (Paul Godfrey or Troy Nielson) what it has worked out, talks it through for twenty to thirty minutes, and together they decide whether the next stage can safely start. There is no checklist to submit. How a team shows its work is up to the team: one document that covers everything well beats three that do not.`);
 p();
 
 c.GATES.forEach((g) => {
@@ -73,7 +73,7 @@ c.GATES.forEach((g) => {
     p(`   A good one: ${d.good.join(" ")}`);
   });
   p();
-  p(`**Questions the review may cover.** These are a self-check rather than a fixed rubric; an advisor may ask these or others.`);
+  p(`**Questions the review may cover.** Use them as a self-check. An advisor may ask these or others.`);
   bullets(g.review);
   p();
   p(`**Exercises that help.** None are required. They are a menu, tagged by the kind of project.`);
@@ -88,7 +88,7 @@ p();
 p(`These are not stages. They run through all four stages, and a reviewer looks for evidence of each at every gate.`);
 p();
 c.HABITS.forEach((h) => {
-  p(`### ${h.name} — ${h.full}`);
+  p(`### ${h.name}: ${h.full}`);
   p();
   p(h.lead);
   p();
@@ -108,14 +108,14 @@ Object.entries(c.PROCESS.review).forEach(([k, items]) => { p(`${k}:`); bullets(i
 
 p(`## Five rules of thumb`);
 p();
-c.PROCESS.rules.forEach(([h, d]) => p(`- **${h}** — ${d}`));
+c.PROCESS.rules.forEach(([h, d]) => p(`- **${h}**: ${d}`));
 p();
 
 p(`## How CSG's values show up`);
 p();
 p(c.PROCESS.values.lead);
 p();
-c.PROCESS.values.rows.forEach(([v, b, d]) => p(`- **${v}** (${b}) — ${d}`));
+c.PROCESS.values.rows.forEach(([v, b, d]) => p(`- **${v}** (${b}): ${d}`));
 p();
 
 p(`## Questions teams ask`);
@@ -135,7 +135,7 @@ c.TOPICS.forEach(([id, name]) => {
   const ids = Object.keys(c.RESOURCES).filter((k) => c.RESOURCES[k].topic === id);
   if (!ids.length) return;
   p(`### ${name}`);
-  ids.forEach((k) => { const r = c.RESOURCES[k]; p(`- [${r.title}](${r.url}) — ${r.type}, ${r.source}, ${r.author}. ${r.why}`); });
+  ids.forEach((k) => { const r = c.RESOURCES[k]; p(`- [${r.title}](${r.url}): ${r.type}, ${r.source}, ${r.author}. ${r.why}`); });
   p();
 });
 
