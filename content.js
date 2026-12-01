@@ -57,7 +57,7 @@ const STAGES = [
 ];
 
 const SEVEN = {
-  lead: "Four of the R's are stages, and every project moves through them in order. The other three are habits that run through all four. The five gates are the checkpoints between the stages.",
+  lead: "Four of the R's are stages, and every project moves through them in order. The other three are habits that run through all four. The five gates are the checkpoints between the stages. A gate is a 20 to 30 minute review with your faculty advisor. You go over what your team has worked out and decide together whether the next stage can start.",
   stages: [
     { word: "Recognize", gloss: "Define the real problem.", go: "gate1" },
     { word: "Research", gloss: "Plan, then find the answer.", go: "gate2" },
@@ -312,11 +312,9 @@ const PROCESS = {
   lead: "Every CSG engagement runs the same arc. Four stages of work, with a gate between each one. A gate is a checkpoint rather than an exam. You show your faculty advisor what the team has worked out, talk it through for twenty to thirty minutes, and together decide whether the next stage can safely start.",
 
   whatIsGate: [
-    "Gates sit where weak work would be expensive to carry forward. After the problem is defined, after the plan is set, after the analysis, after the recommendation, after delivery.",
-    "Each gate lists what your team should have worked out by then. How you show it is up to you. One document that covers it well beats three that do not.",
-    "What a good version looks like is written out for each item, and the questions a review might cover are published in advance.",
-    "The exercises are a menu. Pick the ones that suit your project and skip the rest.",
-    "There is no separate checklist. This is a guide to running the project, not a list of things to submit.",
+    "Gates sit where weak work would cost the most to carry forward. There's one after the problem is defined, after the plan, after the analysis, after the recommendation and after delivery.",
+    "Each gate page lists what your team should have worked out, what a good version looks like, and the questions the review may cover. How you show your work is up to you. One document that covers it well is enough.",
+    "The exercises are a menu. Pick the ones that suit your project and skip the rest. Nothing on this site is a list of things to submit.",
   ],
 
   review: {

@@ -27,7 +27,7 @@
     const r = RESOURCES[id]; if (!r) return "";
     return `<a href="${esc(r.url)}" target="_blank" rel="noopener">
       <div class="ty">${esc(r.type)}<small>${esc(r.source)}</small></div>
-      <div><h3>${esc(r.title)}</h3><div class="au">${esc(r.author)}</div></div>
+      <div><h3>${esc(r.title)}</h3><div class="au">${esc(r.author)}</div><div class="url">${esc(r.url)}</div></div>
       <p class="why">${esc(r.why)}</p>
       <span class="arr" aria-hidden="true">↗</span></a>`;
   }
@@ -182,7 +182,7 @@
                     <h3>${esc(d.name)}</h3>
                     <div class="form">${esc(d.form)}</div>
                     <p class="what">${esc(d.what)}</p>
-                    <div class="good"><div class="t">What good looks like</div><ul>${d.good.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
+                    <details class="good"><summary>What good looks like</summary><ul>${d.good.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>
                   </div>
                   <label class="check"><input type="checkbox" id="${g.key}-d${i}" ${done[i] ? "checked" : ""} aria-label="Mark ${esc(d.name)} complete"><span></span></label>
                 </div>`).join("")}
@@ -190,6 +190,7 @@
               <div class="ledger-foot">
                 <span>Talked through with your faculty advisor in a 20–30 minute review.</span>
                 <button class="ghost" data-prompt title="Copies a briefing for ChatGPT or Claude. Never paste client data.">Copy AI prompt</button>
+                <button class="ghost" data-print title="Opens your browser's print dialog. Choose Save as PDF to keep a copy.">Print or save as PDF</button>
                 <button class="reset" data-reset>Reset progress</button>
               </div>
               <textarea id="promptFallback" hidden rows="8" aria-label="AI prompt text, select and copy"></textarea>
@@ -242,6 +243,7 @@
       const f = b.dataset.fit;
       app.querySelectorAll(".ex").forEach((e) => { e.hidden = !(f === "*" || e.dataset.fit === f || e.dataset.fit === "Every project"); });
     }));
+    app.querySelector("[data-print]").addEventListener("click", () => window.print());
     /* AI prompt */
     const pbtn = app.querySelector("[data-prompt]"), pta = app.querySelector("#promptFallback");
     pbtn.addEventListener("click", async () => {
@@ -336,7 +338,7 @@
         <div class="roles values">${PROCESS.values.rows.map(([v, b, p]) => `<div><b>${esc(v)}<small>${esc(b)}</small></b><span>${esc(p)}</span></div>`).join("")}</div></section>
 
       <section><div class="sec-head"><i>6</i><h2>Questions teams ask</h2></div>
-        <div class="faq">${PROCESS.faq.map(([q, a]) => `<div><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("")}</div></section>
+        <div class="faq">${PROCESS.faq.map(([q, a]) => `<details><summary><h3>${esc(q)}</h3><span class="pm" aria-hidden="true"></span></summary><p>${esc(a)}</p></details>`).join("")}</div></section>
 
       <section><div class="sec-head"><i>7</i><h2>What changed from the July 2026 documents</h2></div>
         <ul class="plain">${PROCESS.changed.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>
@@ -352,12 +354,18 @@
       <h1 class="rise d1">Where to learn the tools</h1>
       <p class="lede rise d2">Grouped by what you are trying to do rather than by gate, because the same source often helps at three of them. Each opens in a new tab.</p>
       ${TOPICS.map(([id, name], i) => { const ids = Object.keys(RESOURCES).filter((k) => RESOURCES[k].topic === id); return ids.length ? `<section><div class="sec-head"><i>${i + 1}</i><h2>${esc(name)}</h2></div><div class="lib">${ids.map(libRow).join("")}</div></section>` : ""; }).join("")}
-      <section class="ai"><div class="sec-head"><i>${TOPICS.length + 1}</i><h2>${esc(AI_INTRO.title)}</h2><p>${esc(AI_INTRO.lead)}</p></div>
+      <section class="ai"><div class="sec-head"><i>${TOPICS.length + 1}</i><h2>${esc(AI_INTRO.title)}</h2><p>${esc(AI_INTRO.lead)} To give an AI tool the whole model at once, share the <a href="llms.txt">plain-text version</a> of this site.</p></div>
         <p class="warn"><b>One hard rule.</b> ${esc(AI_INTRO.rule)}</p>
       </section>
       <nav class="pager" aria-label="Navigation" style="margin-top:48px"><a href="#home"><small>← Home</small><span class="t">The model</span></a><a href="#how"><small>Guide →</small><span class="t">How it works</span></a></nav>
     </div>`;
   }
+
+  /* ---------- Printing ---------- */
+  /* Open every folded section so the paper copy is complete, then put them back. */
+  let closedForPrint = [];
+  window.addEventListener("beforeprint", () => { closedForPrint = [...app.querySelectorAll("details:not([open])")]; closedForPrint.forEach((d) => { d.open = true; }); });
+  window.addEventListener("afterprint", () => { closedForPrint.forEach((d) => { d.open = false; }); closedForPrint = []; });
 
   /* ---------- Router ---------- */
   let spy = null; /* the gate page's scroll tracker; stopped whenever the page changes */
